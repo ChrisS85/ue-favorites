@@ -23,7 +23,8 @@ Apps package 1.0.21 or newer on the radio. Copy the zip into the Toolkit's
 packages folder and install it on the card **3rd party packages**.
 
 Install it together with clients that use it (Subsonic, Audiobookshelf). Those
-applets fall back to their own favorite handling when this package is absent.
+applets require this package for favorite slots and show a message saying it is
+not installed when it is missing.
 
 ## Services
 

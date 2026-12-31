@@ -1,9 +1,10 @@
 # Favorites
 
-A shared favorite-slot applet for the UE Smart Radio Toolkit / Standalone
-Radio stack. Applets store entries in preset slots 1-6; the Favorites screen
-shows every slot and every entry in one place (Settings > Favorites), whichever
-applet saved it.
+A shared favorite-slot applet for a Logitech Squeezebox Radio or UE Smart Radio
+running the [UE Smart Radio Toolkit](https://github.com/HieronymusFox/ue-smart-radio-toolkit)
+with the Standalone Radio Apps package. Applets store entries in preset slots
+1-6; the Favorites screen shows every slot and every entry in one place
+(Settings > Favorites), whichever applet saved it.
 
 An entry names the applet that can open it (`source`) and carries that applet's
 own data, so this applet does not need to know what a Subsonic playlist or an
@@ -18,13 +19,15 @@ Audiobookshelf book is. A slot holds a list of entries:
 
 ## Install
 
-Requires the UE Smart Radio Toolkit 1.1.80 or newer and the Standalone Radio
-Apps package 1.0.21 or newer on the radio. Copy the zip into the Toolkit's
-packages folder and install it on the card **3rd party packages**.
+The radio needs Community Firmware 9.0.2, Standalone Radio Apps 1.0.21 or newer
+and the UE Smart Radio Toolkit 1.1.80 or newer. Install it from the Toolkit's
+**3rd party packages** card: copy the package zip to the Toolkit's packages
+folder, select it and install.
 
-Install it together with clients that use it (Subsonic, Audiobookshelf). Those
-applets require this package for favorite slots and show a message saying it is
-not installed when it is missing.
+Install it together with clients that use it (Subsonic, Audiobookshelf). For
+those applets Favorites is an optional requirement: they work without it for
+browsing and playback, but their favorite slots need this package and holding a
+preset key without it shows a message saying it is not installed.
 
 ## Services
 
@@ -77,3 +80,15 @@ favorites-1.0.1
         FavoritesAccounts.lua   slot store rules
         strings.txt             UI strings
 ```
+
+## Related applets
+
+These applets use the same UE Smart Radio Toolkit and Standalone Radio Apps
+packages. Each has its own repository:
+
+| Applet | What it does | Repository |
+|---|---|---|
+| Favorites | Shared favorite slots for preset keys (this applet) | <https://github.com/ChrisS85/ue-favorites> |
+| Subsonic | Subsonic / OpenSubsonic music, podcast and radio client | <https://github.com/ChrisS85/ue-subsonic> |
+| Audiobookshelf | Audiobookshelf client with progress sync | <https://github.com/ChrisS85/ue-audiobooks> |
+| UPnP Renderer | UPnP / DLNA MediaRenderer for the radio | <https://github.com/ChrisS85/ue-upnp-renderer> |

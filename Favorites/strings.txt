@@ -1,0 +1,59 @@
+FAVORITES
+	DE	Favoriten
+	EN	Favorites
+	FR	Favoris
+
+FAVORITES_SLOT
+	DE	Taste %s
+	EN	Preset %s
+	FR	Touche %s
+
+FAVORITES_SLOT_EMPTY
+	DE	Taste %s: leer
+	EN	Preset %s: empty
+	FR	Touche %s : vide
+
+FAVORITES_SLOT_ONE
+	DE	Taste %s: %s
+	EN	Preset %s: %s
+	FR	Touche %s : %s
+
+FAVORITES_SLOT_MANY
+	DE	Taste %s: %s Einträge
+	EN	Preset %s: %s entries
+	FR	Touche %s : %s entrées
+
+FAVORITES_EMPTY
+	DE	Nichts gespeichert
+	EN	Nothing saved
+	FR	Rien d'enregistré
+
+FAVORITES_OPEN
+	DE	Öffnen
+	EN	Open
+	FR	Ouvrir
+
+FAVORITES_REMOVE
+	DE	Entfernen
+	EN	Remove
+	FR	Supprimer
+
+FAVORITES_MOVE_UP
+	DE	Nach oben
+	EN	Move up
+	FR	Monter
+
+FAVORITES_MOVE_DOWN
+	DE	Nach unten
+	EN	Move down
+	FR	Descendre
+
+FAVORITES_SOURCE_MISSING
+	DE	%s ist nicht installiert
+	EN	%s is not installed
+	FR	%s n'est pas installé
+
+FAVORITES_OPEN_FAILED
+	DE	%s konnte nicht geöffnet werden
+	EN	Could not open %s
+	FR	Impossible d'ouvrir %s

@@ -2,7 +2,8 @@
 
 A shared favorite-slot applet for the UE Smart Radio Toolkit / Standalone
 Radio stack. Applets store entries in preset slots 1-6; the Favorites screen
-shows every slot and every entry in one place, whichever applet saved it.
+shows every slot and every entry in one place (Settings > Favorites), whichever
+applet saved it.
 
 An entry names the applet that can open it (`source`) and carries that applet's
 own data, so this applet does not need to know what a Subsonic playlist or an
@@ -65,12 +66,12 @@ applet was removed reports "not installed" instead of disappearing.
 ## Files
 
 ```
-favorites-1.0.0
+favorites-1.0.1
     package.ini
     README.md
     LICENSE
     Favorites
-        FavoritesMeta.lua       Home row, services, defaults
+        FavoritesMeta.lua       Settings row, services, defaults
         FavoritesApplet.lua     menu, preset keys, service implementations
         FavoritesAccounts.lua   slot store rules
         strings.txt             UI strings

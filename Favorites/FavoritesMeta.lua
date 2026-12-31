@@ -33,8 +33,9 @@ function registerApplet(meta)
 end
 
 function configureApplet(meta)
-	jiveMain:addItem(meta:menuItem("FavoritesMenu", "home", "FAVORITES",
-		function(applet) applet:show() end, 51, nil, "hm_myApps"))
+	-- One global entry for every applet's favorite slots.
+	jiveMain:addItem(meta:menuItem("FavoritesSettings", "settings", "FAVORITES",
+		function(applet) applet:show() end, 22))
 	-- Stay loaded so the preset key listener and the services exist before the
 	-- screen is opened for the first time.
 	appletManager:loadApplet("Favorites")
